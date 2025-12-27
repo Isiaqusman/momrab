@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT</title>
+    <style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+.first-section{
+    display: flex;
+    justify-content: space-around;
+    /* margin-top: 50px; */
+}
+.header{
+    background-image: url(back.png);
+    height: 499px;
+    background-size: cover;
+    width: 100%;
+    background-repeat: no-repeat;
+    opacity: 0.8;
+    justify-content: space-between;
+}
+.header img{
+    height: 150px;
+    margin-left: 30px;
+}
+.menu-child{
+    display: flex;
+    margin-top: 50px;
+}
+.menu-child p{
+    list-style-type: none;
+    padding-left: 10px;
+    color: rgb(0 252 19);
+    font-size: 30px;
+}
+.menu-child svg{
+    color: rgb(0 255 25);
+    height: 30px;
+}
+.button-contact {
+    width: 170px;
+    height: 70px;
+    background-color: #000000;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color:rgb(0 255 25);
+    border: 4px solid rgb(0 252 19);
+    font-size: 20px;
+    cursor: crosshair;
+    margin-top: 40px;
+    padding-left: 15px;
+}
+.button-contact:hover {
+    border:6px solid black;
+    /* background-color:rgb(0 252 19); */
+    background:#0ce31a;
+    color: rgba(0 0 0);
+    font-weight: bolder;
+    font-size: 22px;
+}
+.hr{
+    border: 1px solid rgba(128, 128, 128,0.5);
+    margin-top:25px;
+    margin-bottom: 25px;
+}
+.list-par{
+    justify-content: center;
+    display: flex;
+    list-style-type: none;
+}
+ul {
+    list-style: none;            
+    display: flex;                 
+    padding: 15px ;           
+    }
+li a {
+    text-decoration: none;
+    color: rgb(0 252 19);
+    font-weight: bold;
+    font-size: 18px;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+li a:hover {
+      color: rgba(0 252 19 0.2);
+      font-size: 30px;
+      text-decoration: underline;
+}
+.single{
+    color: rgb(0 252 19);
+    text-align: center;
+    font-weight: bold;
+    font-family:'Courier New';
+    font-size: 50px;
+    margin-top: 40px;
+}
+/* .two-btn{
+    display: flex;
+    justify-content: center;
+    margin-left: 20px;
+} */
+.just{
+    width: 160px;
+    height: 70px;
+    background-color: #000000;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    border: 4px solid rgb(0 252 19);
+    font-size: 15px;
+    cursor: crosshair;
+    margin-top: 40px;
+    padding-left: 5px;
+    color: #0ce31a;
+    padding-left: 15px;
+}
+.just:hover{
+    border: 6px solid black;
+    color: rgba(0 252 19 0.9);
+    font-weight: bolder;
+    /* font-size: 17px; */
+    padding-left: 1px;    
+}
+/* .two-btn p{
+    color: rgb(0 252 19);
+    padding-left: 15px;
+} */
+.food-life{
+    display: flex;
+    margin-left: 35Pc;
+    margin-top: 30px;
+    gap: 10px;
+}
+.food-life p{
+    color: rgb(0 252 19);
+}
+.food-life hr{
+    width: 70px;
+    height: 0px;
+    margin-top: 9px;
+    border: 1px solid rgb(0 252 19);
+}
+.about{
+    text-decoration: underline;
+    font-size: 35px;
+}
+
+
+
+   /* second section */
+.contact-section {
+  padding: 60px 10%;
+  background-color: rgba(0, 0, 0,0.9);
+  color: #0ce31a;
+  height: 180px;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact-left, .contact-right {
+  flex: 1 1 45%;
+  min-width: 280px;
+}
+
+.contact-left h2 {
+  font-style: italic;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.contact-left p a {
+  color:#0ce31a;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.contact-left p a:hover {
+  text-decoration: underline;
+}
+
+.social-icons {
+  margin-top: 20px;
+}
+
+.social-icons a {
+  color: #0ce31a;
+  margin-right: 20px;
+  font-size: 1.5rem;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #c9a15b; /* gold accent */
+}
+.social-icons img{
+    height: 36px;
+}
+.contact-right p {
+  margin: 10px 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #0ce31a;
+}
+
+.contact-right i {
+  /* color: #c9a15b; */
+  margin-right: 10px;
+}
+
+
+
+
+
+   /* footer */
+footer {
+  /* background: url('footer-bg.jpg') no-repeat center center/cover; */
+  background-color: rgba(0, 0, 0,0.9);
+  color: #0ce31a;
+  padding: 50px 20px 20px;
+  padding-top: 140PX;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 100px;
+  margin-left: 100px;
+}
+
+.footer-section h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  display: block;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+.social-icons img {
+  width: 20px;
+  margin-right: 10px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+}
+.c{
+    margin-left: 100px;
+    margin-top: 60px;
+}
+
+    </style>
+</head>
+<body>
+     <header class="header">
+
+
+        <div class="first-section"> 
+            <div class="menu-child">
+                <div>
+                    <a href="menu.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/></svg></div>
+                <div>
+                     <p>MENU</p>
+                </div>
+                </a>
+            </div>
+            <div>
+                <audio id="myAudio" src="Rema-FUN-New-Song-(TrendyBeatz.com).mp3"></audio>
+                <img id="playPauseBtn" src="new thug.png" alt="">
+            </div>
+            <div>
+                 <a href="order.html"><button class="button-contact">ORDER NOW</button></a> 
+            </div>
+        </div>
+
+        <hr class="hr">
+            <div class="list-par">
+                <li class="list"><a href="INDEX.HTML">HOME</a></li>
+                <li class="list"><a href="menu.html">OUR MENU</a></li>
+                <li class="list"><a href="about.html">ABOUT</a></li>
+                <li class="list"><a href="#" class="about">CONTACT</a></li>
+            </div>
+        <hr class="hr">
+        
+        <p class="single">Contact Us for Enquiries & Bookings</p>
+        <div class="food-life">
+            <hr>
+            <p>Get In Touch With Us</p>
+            <hr>
+        </div>
+    </header>
+
+
+
+        <!-- second section -->
+    <section class="contact-section">
+        <div class="contact-container">
+          <div class="contact-left">
+            <h2>Contact Us</h2>
+            <p><a href="mailto:sm@fivecontinentsibadan.com">sm@fivecontinentsibadan.com</a></p>
+            <div class="social-icons">
+            <a href="#"><img src="facebook-f-brands-solid-full.svg" alt=""></a>
+            <a href="#"><img src="whatsapp-brands-solid-full.svg" alt="Instagram"></a>
+          </div>
+      </div>
+      
+      <div class="contact-right">
+        <p><i class="fas fa-map-marker-alt"></i> 
+          Five Continents, inside Golden Tulip Ibadan, Baale Oyewole Road,<br>Jericho GRA, Ibadan</p>
+        <p><i class="fas fa-phone"></i> +234 705 556 0034</p>
+      </div>
+    </div>
+  </section>
+
+
+
+    <footer>
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>LOCATIONS</h3>
+      <ul>
+        <li>Nucleus Restaurant</li>
+        <li>Pacific Lounge</li>
+        <li>Snack County</li>
+        <li>Vibe Club</li>
+        <li>3 Dragons (Chinese)</li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>QUICK LINKS</h3>
+      <ul>
+        <li>About Us</li>
+        <li>Contact</li>
+        <li>Booking</li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>OPENING HOURS</h3>
+      <p><strong>Restaurants Opens</strong><br>Mon – Sunday: 9am to 11pm</p>
+      <p><strong>For Online Orders</strong><br>Mon – Sun: 12pm to 7pm</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>CONTACT</h3>
+      <p><strong>For General Enquiries</strong><br>Phone: 08155577810<br>
+      Email: mm@momraboffa.com</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>FOLLOW</h3>
+      <div class="social-icons">
+        <!-- <a href="https://wa.me/2348132252509?text=Hello%20there!"><img src="facebook-icon.png" alt="Facebook"></a> -->
+         <a href="#"><img src="facebook-f-brands-solid-full.svg" alt=""></a>
+         <a href="#"><img src="whatsapp-brands-solid-full.svg" alt="Instagram"></a>
+      </div>
+    </div>
+  </div>
+
+  <p class="c">© 2024 MOMRAB RESTAURANT - FOOD IS LIFE!</p>
+</footer>
+
+</body>
+</html>

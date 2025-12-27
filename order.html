@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Momrab Restaurant | Order Online</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #000;
+      color: #00ff66;
+      margin: 0;
+      padding: 0;
+      text-align: center; /* Everything centered by default */
+    }
+
+    header {
+      background-color: #000;
+      padding: 1.5rem;
+      border-bottom:2px solid #00ff66;
+      color: #00ff66;
+      height: 100px;
+      /* border-radius: 100px; */
+      opacity: 0.9;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: 1px;
+    }
+
+    .menu {
+      /* background-color: #001a00; */
+      padding: 2rem;
+      color: #00ff66;
+      background-color: #000;
+    }
+
+    .menu h2 {
+      color: #00ff66;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    ol {
+      list-style-type: decimal;
+      margin: 0 auto;
+      padding-left: 2rem;
+      max-width: 600px;
+      text-align: left; 
+    }
+
+    ol li {
+      margin: 0.6rem;
+      padding: 12px ;
+      border-bottom: 1px solid #00ff66;
+      text-align: left;
+    }
+
+    .order-form {
+      background-color: #000;
+      padding: 2rem;
+    }
+
+    .order-form h2 {
+      color: #00ff66;
+      margin-bottom: 1rem;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      max-width: 400px;
+      margin: 0 auto;
+      text-align: left; 
+    }
+    .select{
+      width: 379px;
+    }
+    input::placeholder{
+        color: #00ff66;
+    }
+    input, select, button {
+      padding: 13px;
+      width: 22pc;
+      border-radius: 5px;
+      border: 1px solid #00ff66;
+      background-color: #111;
+      color:#00ff66;
+      text-align:start;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: #00ff66;
+    }
+
+    button {
+      background-color: #00ff66;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: black;
+      color: #00ff66;
+
+    }
+    footer {
+      background-color: #000;
+      color: #00ff66;
+      border-top: 1px solid #00ff66;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+    .submit{
+      width: 379px;
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      ol {
+        max-width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="new">
+      <h1>Momrab Restaurant</h1>
+      <p>Delicious Meals, Fast Service</p>
+    </div>
+  </header>
+
+  <section class="menu">
+    <h2>Our Menu</h2>
+    <div>
+      <ol>
+        <li>Peppered Turkey</li>
+        <li>Croaker Fish</li>
+        <li>Chicken Shawarma</li>
+        <li>Beef Brochettes</li>
+        <li>Peppered Chicken</li>
+        <li>Peppered Gizzards</li>
+        <li>Yam Fingers</li>
+        <li>Plantain</li>
+        <li>Spicy Prawns</li>
+        <li>Peppered Snails</li>
+        <li>Shrimps & Mayonnaise Springrolls</li>
+        <li>Fresh Spinach Leaves, Shrimps, Prawns, Calamari, and Crab</li>
+        <li>Choice of Croaker Fish or Tilapia Fish, Chicken or Goat Meat</li>
+        <li>Pounded Yam, Amala, Semovita, or Eba</li>
+        <li>Rice-Flavorful tomatoes and pepper puree, onions, and other seasonings</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="order-form">
+    <h2>Place Your Order</h2>
+    <form id="orderForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="tel" id="phone" placeholder="Phone Number" required />
+      <select id="item" class="select">
+        <option value="">Select an Item</option>
+        <option>Peppered Turkey</option>
+        <option>Croaker Fish</option>
+        <option>Chicken Shawarma</option>
+        <option>Beef Brochettes</option>
+        <option>Peppered Chicken</option>
+        <option>Peppered Gizzards</option>
+        <option>Yam Fingers</option>
+        <option>Plantain</option>
+        <option>Spicy Prawns</option>
+        <option>Peppered Snails</option>
+        <option>Shrimps & Mayonnaise Springrolls</option>
+        <option>Fresh Spinach Leaves, Shrimps, Prawns, Calamari, and Crab</option>
+        <option>Choice of Croaker Fish or Tilapia Fish, Chicken or Goat Meat</option>
+        <option>Pounded Yam, Amala, Semovita, or Eba</option>
+        <option>Rice-Flavorful tomatoes and pepper puree, onions, and other seasonings</option>
+      </select>
+      <input type="text" id="Address" placeholder="Your Address" required>
+      <input type="number" id="quantity" min="1" placeholder="Quantity" required />
+      <button type="submit" class="submit">Submit Order</button>
+    </form>
+  </section>
+
+  <footer>
+    <p><strong>Address:</strong> No 18 Ibrahim Taiwo Road, Offa</p>
+    <p><strong>Phone:</strong> 08154477810 | <strong>Open:</strong> Monday-Friday</p>
+    <p>&copy; 2025 Momrab Restaurant</p>
+  </footer>
+
+  <script>
+  const form = document.getElementById('orderForm');
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    const name = document.getElementById('name').value;
+    const phone = document.getElementById('phone').value;
+    const item = document.getElementById('item').value;
+    const quantity = document.getElementById('quantity').value;
+    const  address = document.getElementById('Address').value;
+
+    if (name && phone && item && quantity && address) {
+      alert(`Thank you,  ${name}! Your order for ${quantity} ${item} Has been received. We will contact you soon at ${phone}, and deliver it to this address: ${address}.`);
+      form.reset();
+    } else {
+      alert("Please fill out all fields before submitting your order.");
+    }
+  });
+</script>
+
+</body>
+</html>

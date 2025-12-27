@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABOUT</title>
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+.first-section{
+    display: flex;
+    justify-content: space-evenly;
+    /* margin-top: 50px; */
+}
+.header{
+    background-image: url(back.png);
+    height: 669px;
+    background-size: cover;
+    width: 100%;
+    background-repeat: no-repeat;
+    opacity: 0.8;
+    justify-content: space-between;
+}
+.header img{
+    height: 150px;
+    margin-left: 360px;
+}
+.menu-child{
+    display: flex;
+    margin-top: 50px;
+}
+.menu-child p{
+    list-style-type: none;
+    padding-left: 10px;
+    color: rgb(0 252 19);
+    font-size: 30px;
+}
+.menu-child svg{
+    color: rgb(0 255 25);
+    height: 30px;
+}
+.button-contact {
+    width: 170px;
+    height: 70px;
+    background-color: #000;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color:rgb(0 255 25);
+    border: 4px solid rgb(0 252 19);
+    font-size: 20px;
+    cursor: crosshair;
+    margin-top: 40px;
+    padding-left: 15px;
+}
+.button-contact:hover {
+    border:6px solid black;
+    /* background-color:rgb(0 252 19); */
+    /* background:linear-gradient(45deg,#0ce31a , #000, #0ce31a,#000,#0ce31a,#000,#0ce31a,#000); */
+    color: rgba(0 252 19 0.9);
+    font-weight: bolder;
+    font-size: 22px;
+}
+.hr{
+    border: 1px solid rgba(128, 128, 128,0.5);
+    margin-top:25px;
+    margin-bottom: 25px;
+}
+.list-par{
+    justify-content: center;
+    display: flex;
+    list-style-type: none;
+}
+ul {
+    list-style: none;            
+    display: flex;                 
+    padding: 15px ;           
+    }
+li a {
+    text-decoration: none;
+    color: rgb(0 252 19);
+    font-weight: bold;
+    font-size: 18px;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+li a:hover {
+      color: rgba(0 252 19 0.2);
+      font-size: 30px;
+      text-decoration: underline;
+}
+.single{
+    color: rgb(0 252 19);
+    text-align: center;
+    font-weight: bold;
+    font-family:'Courier New';
+    font-size: 70px;
+    margin-top: 80px;
+}
+/* .two-btn{
+    display: flex;
+    justify-content: center;
+    margin-left: 20px;
+} */
+.just{
+    width: 160px;
+    height: 70px;
+    background-color: #000000;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    border: 4px solid rgb(0 252 19);
+    font-size: 15px;
+    cursor: crosshair;
+    margin-top: 40px;
+    padding-left: 5px;
+    color: #0ce31a;
+    padding-left: 15px;
+}
+.just:hover{
+    background:linear-gradient(45deg,#0ce31a , #000, #0ce31a,#000,#0ce31a,#000,#0ce31a,#000);
+    border: 6px solid black;
+    color: rgba(0 252 19 0.9);
+    font-weight: bolder;
+    /* font-size: 17px; */
+    padding-left: 1px;    
+}
+/* .two-btn p{
+    color: rgb(0 252 19);
+    padding-left: 15px;
+} */
+.food-life{
+    display: flex;
+    margin-left: 30Pc;
+    margin-top: 60px;
+    gap: 10px;
+}
+.food-life p{
+    color: rgb(0 252 19);
+}
+.food-life hr{
+    width: 70px;
+    height: 0px;
+    margin-top: 9px;
+    border: 1px solid rgb(0 252 19);
+}
+.about{
+    text-decoration: underline;
+    font-size: 35px;
+}
+   
+
+
+ 
+
+
+    /* second section */
+.about-section {
+  background-color: rgba(0, 0, 0,0.9); 
+  text-align: center;
+  padding: 100px 20px;
+  color: #0ce31a;
+}
+.text-container {
+  width: 80%;
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+.text-container h2 {
+  font-style: italic;
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+.text-container p {
+  font-size: 16px;
+}
+.button-contact {
+    width: 170px;
+    height: 70px;
+    background-color:lightgray;
+    opacity: 0.9;
+    border-radius: 9999px;
+    display: flex;
+    color:rgb(0 0 0);
+    font-weight: bolder;
+    border: 4px solid rgb(0 252 19);
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 40px;
+    padding-left: 16px;
+    margin-left: 360px;
+}
+.button-contact:hover {
+    border:6px solid #0ce31a;
+    /* background-color:rgb(0 252 19); */
+    background:black;
+    color:#0ce31a;
+    font-weight: bold;
+    font-size: 19px;
+}
+.food-life1{
+    display: flex;
+    margin-left: 16Pc;
+    margin-top: 60px;
+}
+.food-life1 p{
+    color: rgb(0 252 19);
+}
+.food-life1 hr{
+    width: 60px;
+    height: 0px;
+    margin-top: 14px;
+    border: 1px solid rgb(0 252 19);
+}
+.history{
+    display: flex;
+    margin-top: 70px;
+}
+.history-child1{
+    margin-right: 170px;
+}
+.history hr{
+    height: 270px;
+    margin-left: 69px;
+    border:1px solid #0ce31a;
+    background-color: #0ce31a;
+    width: 3px;
+    top: 0;
+}
+.history span{
+    text-align: center;
+    font-size: 20pxb;
+}
+.p-1{
+    margin-right: 100px;
+    margin-left: 90px;
+    font-size: 30px;
+    font-weight: bolder;
+}
+
+.history img{
+    width: 163px;
+    height: 170px;
+    margin-top: 60px;
+}
+
+
+
+
+  /* footer */
+footer {
+  /* background: url('footer-bg.jpg') no-repeat center center/cover; */
+  background-color: rgba(0, 0, 0,0.9);
+  color: #0ce31a;
+  padding: 50px 20px 20px;
+  padding-top: 140PX;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 100px;
+  margin-left: 100px;
+}
+
+.footer-section h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  display: block;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+.social-icons img {
+  width: 20px;
+  margin-right: 10px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+}
+.c{
+    margin-left: 100px;
+    margin-top: 60px;
+}
+
+  
+
+
+
+    </style>
+</head>
+<body>
+        <header class="header">
+
+
+        <div class="first-section"> 
+                   <!-- menu image and text -->
+            <div class="menu-child">
+                <div>
+                    <a href="menu.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/></svg></div>
+                <div>
+                     <p>MENU</p>
+                </div>
+                </a>
+            </div>
+            <div>
+                <audio id="myAudio" src="Rema-FUN-New-Song-(TrendyBeatz.com).mp3"></audio>
+                <img id="playPauseBtn" src="new thug.png" alt="">
+            </div>
+            <div>
+                 <a href="order.html"><button class="button-contact">ORDER NOW</button> </a>
+            </div>
+        </div>
+
+        <hr class="hr">
+            <div class="list-par">
+                <li class="list"><a href="INDEX.HTML">HOME</a></li>
+                <li class="list"><a href="menu.html">OUR MENU</a></li>
+                <li class="list"><a href="#" class="about">ABOUT</a></li>
+                <li class="list"><a href="contact.html">CONTACT</a></li>
+            </div>
+        <hr class="hr">
+        
+        <p class="single">Established in 2024</p>
+        <div class="food-life">
+            <hr>
+            <p>The Story Behind MOMRAB RESTAURANT</p>
+            <hr>
+        </div>
+    </header>
+
+
+
+          <!-- second section -->
+    <section class="about-section">
+        <div class="text-container">
+          <img src="fork new.png" alt="" width="70px">
+          <h2>A taste that leaves you craving more!</h2>
+
+          <p>At Momrab restaurant, our passion lies in bringing the diverse flavors of the world together under one roof. With a dedication to culinary excellence and a commitment to creating memorable dining experiences, we invite you to join us on a journey across five continents without ever leaving your seat. From the bustling streets of Asia to the rustic charm of Africa, each dish tells a story of culture and tradition, carefully curated to delight and inspire. Welcome to our table, where every meal is a celebration of global cuisine.</p>
+
+          <button class="button-contact" >ORDER NOW</button>
+
+          <div class="food-life1">
+            <hr>
+            <p>The Story Behind MOMRAB RESTAURANT</p>
+            <hr>
+          </div>
+          
+
+          <div class="history">
+            <div>
+                <span>2024</span>
+                <p class="p-1">When the story began</p>
+                <p class="p">In 2020, Nucleus Restaurant emerged as the cornerstone of our culinary  <br>vision, presenting diners with a tranquil outdoor oasis amid lush orchards. <br>Its serene ambiance and delectable cuisine set the stage for our culinary <br>journey. Buoyed by its success, we embarked on a path of expansion, <br>driven by a commitment to innovation and excellence. This pivotal moment <br>marked the beginning of our relentless pursuit of culinary perfection and <br>unparalleled hospitality.</p>
+            </div>
+            <div class="history-child1">
+                <hr>
+            </div>
+            <div>
+            <img src="new thug.png" alt=""></div>
+          </div>
+        </div>
+    </section>
+
+
+       <!-- footer  -->
+    <footer>
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>LOCATIONS</h3>
+      <ul>
+        <li>Nucleus Restaurant</li>
+        <li>Pacific Lounge</li>
+        <li>Snack County</li>
+        <li>Vibe Club</li>
+        <li>3 Dragons (Chinese)</li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>QUICK LINKS</h3>
+      <ul>
+        <li>About Us</li>
+        <li>Contact</li>
+        <li>Booking</li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>OPENING HOURS</h3>
+      <p><strong>Restaurants Opens</strong><br>Mon – Sunday: 9am to 11pm</p>
+      <p><strong>For Online Orders</strong><br>Mon – Sun: 12pm to 7pm</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>CONTACT</h3>
+      <p><strong>For General Enquiries</strong><br>Phone: 0705 556 0034<br>
+      Email: sm@fivecontinentsibadan.com</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>FOLLOW</h3>
+      <div class="social-icons">
+        <!-- <a href="https://wa.me/2348132252509?text=Hello%20there!"><img src="facebook-icon.png" alt="Facebook"></a> -->
+         <a href="#"><img src="facebook-f-brands-solid-full.svg" alt=""></a>
+        <a href="#"><img src="whatsapp-brands-solid-full.svg" alt="Instagram"></a>
+      </div>
+    </div>
+  </div>
+
+  <p class="c">© 2024 FIVE CONTINENTS - FOOD IS LIFE! MUSIC: A NIGHT ALONE BY TRACKTRIBE</p>
+</footer>
+
+</body>
+</html>

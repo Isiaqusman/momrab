@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MENU</title>
+    <style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .header{
+        background-image: url(image\ pot\ back.png);
+        height: 670px;
+        background-size: cover;
+        width: 100%;
+        background-repeat: no-repeat;
+        /* opacity: 0.9; */
+    }
+    .header-img{
+        justify-content: center;
+        margin-left: 550px;
+        height: 200px;
+    }
+    /* .list-par{
+        justify-content: center;
+        display: flex;
+        list-style-type: none;
+    }
+    ul {
+        list-style: none;            
+        display: block;                 
+        padding: 1px ;           
+    }
+    li a {
+        text-decoration: none;
+        color: rgb(0 0 0);
+        font-weight: bold;
+        font-size: 38px;
+        margin-left: 30px;
+        margin-top: 30px;
+    } */
+    ul {
+        list-style: none;
+        text-align: center;
+        padding: 0;
+    }
+
+    li {
+        margin: 20px 0;
+    }
+
+    a {
+        text-decoration: none;
+        /* color: #000; */
+        color: rgb(0,255,9);
+        font-weight: bolder;
+        font-size: 28px;
+        letter-spacing: 2px;
+        gap: 30px;
+    }
+    .hr{
+        border: 1px solid rgba(128, 128, 128,0.8);
+        margin-top:80px;
+        margin-left: 160px;
+        width: 80%;
+    }
+    p{ 
+        margin-top: 40px;
+        text-align: center;
+        color: rgb(0,255,9); 
+    }
+    .icon-p{
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 20px;
+    }
+    .icon-p img{
+        height: 50px;
+        width: 30px;
+        
+    }
+
+
+
+           /* media query */
+    @media (max-width: 600px) {
+    .header {
+        height: auto;
+        padding: 40px 10px;
+    }
+
+    .header-img {
+        height: 150px;
+        margin-left: 99px;
+    }
+
+    a {
+        font-size: 22px;
+    }
+
+    .hr {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .icon-p img {
+        height: 40px;
+        width: 25px;
+    }
+}
+
+/* 💻 Tablet (601px–1024px) */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .header {
+        height: 500px;
+    }
+
+    .header-img {
+        height: 80px;
+        padding-left: 140px;
+    }
+
+    a {
+        font-size: 24px;
+    }
+
+    .icon-p {
+        gap: 30px;
+    }
+}
+
+/* 🖥️ Large screens (above 1024px) */
+@media (min-width: 1025px) {
+    .header {
+        height: 670px;
+    }
+}
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div>
+           <audio id="myAudio" src="Rema-FUN-New-Song-(TrendyBeatz.com).mp3"></audio>
+           <img id="playPauseBtn" src="new thug.png" alt="" class="header-img">
+        </div>
+        <ul>
+            <li><a href="INDEX.HTML">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="menu.html">OUR MENU</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+        <hr class="hr">
+        <div class="icon-p">
+            <a href="#"><img src="facebook-f-brands-solid-full.svg" alt=""></a>
+            <a href="#"><img src="whatsapp-brands-solid-full.svg" alt=""></a>
+        </div>
+        <p>© Copyright Momrab restaurant offa.</p>
+    </header>
+
+
+
+          <!-- java script -->
+    <script>
+        const audio = document.getElementById('myAudio');
+        const playPauseBtn = document.getElementById('playPauseBtn');
+
+        playPauseBtn.addEventListener('click', () => {
+        if (audio.paused) {
+        audio.play();
+        } else {
+        audio.pause();
+        }
+    });
+    </script>             
+</body>
+</html>
